@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom"
 
 function SignUp() {
   const navigate = useNavigate();
@@ -10,7 +10,7 @@ function SignUp() {
   const signUp = async (e) => {
     e.preventDefault();
     try {
-      await axios.post("https://fullstack-coding.onrender.comusers/", {
+      await axios.post("https://fullstack-coding.onrender.com/users", {
         email,
         password,
       });

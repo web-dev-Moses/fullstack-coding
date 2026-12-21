@@ -10,7 +10,7 @@ function Users() {
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const res = await axios.get("https://fullstack-coding.onrender.comusers//");
+        const res = await axios.get("https://fullstack-coding.onrender.com/users/");
         setUsers(res.data);
         setLoading(false);
         setError(null);
