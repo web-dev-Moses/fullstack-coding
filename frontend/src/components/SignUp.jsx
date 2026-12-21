@@ -10,7 +10,7 @@ function SignUp() {
   const signUp = async (e) => {
     e.preventDefault();
     try {
-      await axios.post("https://fullstack-coding.onrender.comusers", {
+      await axios.post("https://fullstack-coding.onrender.comusers/", {
         email,
         password,
       });
