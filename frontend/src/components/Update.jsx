@@ -14,7 +14,7 @@ function Update() {
     e.preventDefault();
     try {
       await axios.put(
-        "http://localhost:2468/user/update",
+        "https://fullstack-coding.onrender.comuser/update",
         { role },
         { headers: { Authorization: `Bearer ${token}` } },
       );
